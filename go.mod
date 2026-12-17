@@ -3,7 +3,7 @@ module github.com/chenwei791129/multiablo
 go 1.27.1
 
 require (
-	fyne.io/fyne/v2 v2.8.4
+	fyne.io/fyne/v2 v2.8.5
 	github.com/leonelquinteros/gotext v1.8.0
 	golang.org/x/sys v0.51.0
 )
